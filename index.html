@@ -11,6 +11,49 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
   
 
+
+<style id="outlet-desktop-layout">
+@media (min-width: 901px) {
+  #tienda-online .bf-banner { display:block; padding:32px; }
+  #tienda-online .bf-copy { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:24px; align-items:end; margin-bottom:24px; }
+  #tienda-online .bf-copy h2 { grid-column:1; font-size:3.5rem; margin:10px 0 0; }
+  #tienda-online .bf-copy p { grid-column:1; margin:10px 0 0; }
+  #tienda-online .bf-copy .bf-kicker { grid-column:1; justify-self:start; }
+  #tienda-online .bf-copy .bf-cta { grid-column:2; grid-row:2 / span 2; margin:0; }
+  #tienda-online .open-outlet-cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; scroll-margin-top:100px; }
+  #tienda-online .open-outlet-cards article { padding:16px; }
+  #tienda-online .open-outlet-cards img { aspect-ratio:1; object-fit:contain; background:#1b181a; }
+  #tienda-online .open-outlet-filters { padding-bottom:12px; border-bottom:1px solid #74636a; }
+}
+@media (min-width: 1240px) {
+  #tienda-online .open-outlet-cards { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+</style><style id="outlet-store-layout">
+#tienda-online .bf-banner{display:block;background:#f7f7f8;color:#18181b;border:1px solid #e4e4e7;box-shadow:none;padding:clamp(16px,3vw,34px)}
+#tienda-online .bf-banner:before{display:none}
+#tienda-online .bf-copy{display:block;margin-bottom:24px}
+#tienda-online .bf-copy h2{color:#161619;font-size:clamp(2.7rem,5vw,4.3rem);margin:8px 0}
+#tienda-online .bf-copy p{color:#52525b;margin:0}
+#tienda-online .bf-kicker{color:#a81320;background:#ffe9eb}
+#tienda-online .bf-cta{display:none}
+#tienda-online .open-outlet-cards{gap:16px;align-items:stretch;grid-template-columns:repeat(2,minmax(0,1fr))}
+#tienda-online .open-outlet-filters{color:#3f3f46;border-bottom:1px solid #ddd;padding-bottom:14px}
+#tienda-online .open-outlet-filters label{background:#fff;border:1px solid #d4d4d8;color:#27272a}
+#tienda-online .open-outlet-filters label:has(:checked){background:#18181b;color:white;outline:0;border-color:#18181b}
+#tienda-online .open-outlet-filters input{accent-color:#cf1425}
+#tienda-online .open-outlet-cards article{padding:0;overflow:hidden;border-radius:14px;border:1px solid #e4e4e7;background:#fff;box-shadow:0 3px 12px #18181b0a}
+#tienda-online .outlet-photo{aspect-ratio:1;background:#eee}
+#tienda-online .outlet-photo img{width:100%;height:100%;object-fit:contain;margin:0;border-radius:0}
+#tienda-online .outlet-card-info{padding:15px}
+#tienda-online .outlet-card-info h3{color:#18181b;font-size:1rem;line-height:1.3;min-height:2.6em;margin-bottom:8px}
+#tienda-online .outlet-card-info .outlet-price{color:#a81320;font-size:1.3rem;font-weight:800;margin-bottom:12px}
+#tienda-online .outlet-card-info .outlet-meta{color:#52525b;font-size:.87rem;margin:8px 0 0}
+#tienda-online .outlet-color{display:grid;gap:4px;font-size:.85rem;color:#3f3f46}
+#tienda-online .outlet-color select{width:100%;padding:7px 8px;border:1px solid #d4d4d8;border-radius:7px;background:white;color:#18181b;font:inherit}
+#tienda-online .outlet-card-info .outlet-buy{display:block;text-align:center;background:#bc1423;color:#fff;border-radius:7px;margin-top:12px;padding:8px;font-weight:700;text-decoration:none}
+@media(min-width:1100px){#tienda-online .open-outlet-cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:440px){#tienda-online .open-outlet-cards{grid-template-columns:1fr}}
+</style>
 <!-- SEO Meta Tags -->
 <title>Open Indumentaria | Uniformes y ropa de trabajo con el logo de tu empresa</title>
 <meta name="description" content="OPEN Indumentaria, Grupo Ballerini SRL. Indumentaria laboral y corporativa personalizada en Salta. Consultá por WhatsApp uniformes para empresas, comercios y equipos de trabajo." />
@@ -21,6 +64,7 @@
 <meta name="twitter:title" content="Open Indumentaria | Uniformes y ropa de trabajo con el logo de tu empresa" />
 <meta name="twitter:description" content="OPEN Indumentaria, Grupo Ballerini SRL. Indumentaria laboral y corporativa personalizada en Salta. Consultá por WhatsApp uniformes para empresas, comercios y equipos de trabajo." />
 <!-- End SEO Meta Tags -->
+<meta name="sheet-data-url" content="https://app.orkestic.com/api/public/landing-pages/9369/sheet-data">
 <script data-lp-token-hydrate>
 (function(){try{
   var slug="lp-mwjf96u9-yjazh";
@@ -357,11 +401,11 @@
           <div class="hero-copy">
             <div class="eyebrow" data-aos="fade-up">
               <span class="dot" aria-hidden="true"></span>
-              Empresas y comercios · uniformes y ropa de trabajo
+              OPEN Indumentaria · Salta, Argentina
             </div>
-            <h1>Uniformes y ropa de trabajo con el logo de tu empresa</h1>
-            <p data-aos="fade-up" data-aos-delay="100">Vestí a tu equipo con prendas que acompañen su actividad y representen tu marca. Te asesoramos para elegir modelos y personalización desde Salta, Argentina.</p>
-            <p class="hero-note" data-aos="fade-up" data-aos-delay="150" style="margin-top:14px;font-weight:700;color:var(--accent-dark);">Tu equipo, tu marca, tu uniforme.</p>
+            <h1>Indumentaria laboral para minería e industria</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Cotizá parkas, chalecos y uniformes para tu operación. Indicá cantidades, curva de talles y requisitos de personalización para recibir una propuesta para tu empresa.</p>
+            
 
             <div class="hero-actions" data-aos="fade-up" data-aos-delay="200">
               <a class="btn btn-primary btn-whatsapp" href="https://wa.me/5493875916465?text=Hola,%20quiero%20un%20presupuesto%20para%20uniformes%20con%20el%20logo%20de%20mi%20empresa." target="_blank" rel="noopener noreferrer">
@@ -370,11 +414,7 @@
               <a class="btn btn-secondary" href="#catalogo">Ver catálogo</a>
             </div>
 
-            <div class="hero-note" data-aos="fade-up" data-aos-delay="250">
-              <span>Asesoramiento por WhatsApp</span>
-              <span>Personalización según prenda</span>
-              <span>Atención para empresas y comercios</span>
-            </div>
+            
           </div>
 
           <div class="hero-visual" data-aos="fade-left" data-aos-delay="100" aria-label="Parka roja con cintas reflectivas">
@@ -384,6 +424,8 @@
         </div>
       </div>
     </section>
+
+    
 
     <section data-section="catalogo" id="catalogo">
       <div class="shell">
