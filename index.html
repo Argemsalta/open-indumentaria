@@ -53,6 +53,16 @@
 #tienda-online .outlet-card-info .outlet-buy{display:block;text-align:center;background:#bc1423;color:#fff;border-radius:7px;margin-top:12px;padding:8px;font-weight:700;text-decoration:none}
 @media(min-width:1100px){#tienda-online .open-outlet-cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:440px){#tienda-online .open-outlet-cards{grid-template-columns:1fr}}
+</style><style id="open-hero-background">
+#inicio.hero{position:relative;isolation:isolate;overflow:hidden;min-height:580px;padding:72px 0;display:flex;align-items:center;background:#172025 url('https://catalogo-open-indumentaria.lovable.app/__l5e/assets-v1/8a4131eb-409c-4151-ad5b-abdbfd0b2b61/parka-hombre-roja.png') right center/auto 100% no-repeat}
+#inicio.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#172025 0%,rgba(23,32,37,.98) 35%,rgba(23,32,37,.82) 56%,rgba(23,32,37,.18) 78%,rgba(23,32,37,.08) 100%)}
+#inicio .hero-grid{display:block}#inicio .hero-copy{max-width:700px;padding:0}
+#inicio h1{color:#fff;font-size:clamp(2.3rem,4.4vw,4.25rem);max-width:19ch;line-height:1.06}
+#inicio .hero-copy>p{color:#e4e9ec;max-width:53ch;font-size:1.12rem;line-height:1.65}
+#inicio .eyebrow{color:#fff;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.24)}
+#inicio .hero-actions{max-width:620px;gap:12px}#inicio .btn-secondary{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.6)}#inicio .btn-secondary:hover{background:rgba(255,255,255,.18)}
+@media(min-width:1500px){#inicio.hero{background-size:auto 110%;background-position:88% 30%}}
+@media(max-width:720px){#inicio.hero{min-height:0;padding:56px 0;background-position:right top;background-size:auto 100%}#inicio.hero::before{background:linear-gradient(90deg,rgba(13,23,29,.95),rgba(13,23,29,.76))}#inicio .hero-copy{max-width:100%}#inicio h1{max-width:18ch}#inicio .hero-actions{display:grid;grid-template-columns:1fr}#inicio .btn{width:100%;font-size:.94rem}#inicio .hero-copy>p{font-size:1rem}}
 </style>
 <!-- SEO Meta Tags -->
 <title>Open Indumentaria | Uniformes y ropa de trabajo con el logo de tu empresa</title>
@@ -420,10 +430,7 @@
             
           </div>
 
-          <div class="hero-visual" data-aos="fade-left" data-aos-delay="100" aria-label="Parka roja con cintas reflectivas">
-            <div class="photo" role="img" aria-label="Operario con parka roja con cintas reflectivas y casco blanco"></div>
-            <div class="overlay"></div>
-          </div>
+
         </div>
       </div>
     </section>
